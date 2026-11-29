@@ -1,0 +1,11 @@
+                                     umm    siglip    swinv2
+real: ImageNet 오탐                  24.3%     16.2%      3.2%
+real: Open Images 상품 오탐            21.6%     52.5%     20.5%
+real: DOCCI 오탐                      7.1%     22.8%      0.0%
+AI: OpenFake 탐지                    36.7%     77.4%     70.2%
+AI: OpenFake(재압축) 탐지               30.2%     85.9%     58.7%
+AI: FLUX.2 탐지                      27.1%     62.7%     23.7%
+AI: GPT-image 탐지                   51.5%     75.8%     90.9%
+umm AUC 0.559
+siglip AUC 0.75
+swinv2 AUC 0.838

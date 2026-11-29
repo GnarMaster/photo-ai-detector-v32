@@ -1,0 +1,7 @@
+B1 팀 현재 (학습 없음)              | imagenet→docci 오탐 16.2% 탐지 76.7% | docci→imagenet 오탐  1.8% 탐지 76.7% | 처음 보는 생성기: flux.2 29.7%, gpt 55.4%
+L2 재학습 C=0.0001              | imagenet→docci 오탐 51.3% 탐지 81.0% | docci→imagenet 오탐  4.1% 탐지 73.1% | 처음 보는 생성기: flux.2 15.3%, gpt 47.7%
+L2 재학습 C=0.001               | imagenet→docci 오탐 70.6% 탐지 96.7% | docci→imagenet 오탐 85.1% 탐지 94.4% | 처음 보는 생성기: flux.2 55.9%, gpt 70.8%
+L2 재학습 C=0.01                | imagenet→docci 오탐 83.2% 탐지 98.7% | docci→imagenet 오탐 89.4% 탐지 96.1% | 처음 보는 생성기: flux.2 83.9%, gpt 80.0%
+축소 보정 head λ=10              | imagenet→docci 오탐 26.9% 탐지 88.2% | docci→imagenet 오탐  2.3% 탐지 77.0% | 처음 보는 생성기: flux.2 21.2%, gpt 56.9%
+축소 보정 head λ=1               | imagenet→docci 오탐 28.9% 탐지 88.5% | docci→imagenet 오탐  3.4% 탐지 79.0% | 처음 보는 생성기: flux.2 23.7%, gpt 58.5%
+축소 보정 head λ=0.1             | imagenet→docci 오탐 35.0% 탐지 89.8% | docci→imagenet 오탐  8.6% 탐지 83.9% | 처음 보는 생성기: flux.2 28.8%, gpt 63.1%

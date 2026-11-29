@@ -1,0 +1,36 @@
+{
+ "description": "Retrained head (use with team head): class-balanced logistic regression on DDA features with JPEG augmentation",
+ "real_sources": {
+  "imagenet": 444,
+  "docci": 197,
+  "openimages_products": 1073,
+  "vision_phones_original": 0,
+  "vision_phones_whatsapp": 0
+ },
+ "ai_sources": {
+  "aurora-20-1-25": 6,
+  "flux.2-klein-9b": 118,
+  "frames-23-1-25": 4,
+  "gpt-image-1.5": 65,
+  "halfmoon-4-4-25": 5,
+  "ideogram-2.0": 4,
+  "illustrious": 100,
+  "lumina-17-2-25": 6,
+  "midjourney-7": 44,
+  "nano-banana-pro": 4,
+  "recraft-v2": 3,
+  "recraft-v3": 14,
+  "seedream-v5.0": 5,
+  "veo-3": 28,
+  "wan-video-2.5": 16,
+  "z-image-turbo": 187
+ },
+ "augmentation": "each image + copy downscaled 50% and re-encoded JPEG q75",
+ "regularization_C": 0.1,
+ "datasets": {
+  "OpenFakeTiny core/test": "CC-BY-NC-4.0",
+  "Open Images (Flickr photos)": "CC-BY-2.0 per image",
+  "VISION (Univ. Florence)": "CC-BY-SA-4.0 (if used)"
+ },
+ "preprocessing": "RGB CenterCrop336 CLIP normalization"
+}

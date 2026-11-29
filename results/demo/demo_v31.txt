@@ -1,0 +1,32 @@
+v3.1 시연 정답률 93.4% (실사진 통과 93.1%, AI 탐지 93.7%)
+
+real: 고화질 원본(Open Images 원본)               0.0%
+real: VISION 휴대폰                          16.0%
+real: Pexels 고화질                           4.1%
+real: Open Images 상품                       3.0%
+real: Reddit 실사진                          11.3%
+real: DOCCI 고화질                           21.2%
+real: LAION(웹 사진)                         12.5%
+real: ImageNet                             0.5%
+AI: 최신 서비스(GPT·Gemini·Imagen·MJ 등)        88.3%
+AI: GPT-image                             76.7%
+AI: Gemini(nano-banana)                  100.0%
+AI: Reddit 실제 유통 AI                       95.9%
+AI: AI 편집 사진                              97.0%
+AI: 기타 생성기(OpenFake)                      95.8%
+AI: 재압축 AI(카톡 전송 가정)                      80.3%
+시연 실사진 통과율(그룹 평균)                         93.1%
+시연 AI 탐지율(그룹 평균)                          93.7%
+시연 정답률                                    93.4%
+
+보기별 (테스트 절반)                                원본    재공유(50%+JP    WEBP(1024,    고화질 확대(204
+real 오탐: 고화질 원본(HR)                       0.0%          3.8%          0.0%          0.0%
+real 오탐: VISION 휴대폰                      16.0%          8.0%         12.0%          4.0%
+real 오탐: Pexels                           4.1%          6.1%         16.3%         13.6%
+real 오탐: OI 상품                            3.0%          2.2%          8.2%          6.9%
+real 오탐: Reddit 실사진                      11.3%         12.2%         19.1%         25.2%
+real 오탐: DOCCI(학습 제외 고화질)                19.8%         23.4%         30.5%         21.3%
+AI 탐지: 최신 서비스                            88.3%         68.3%         71.7%         87.5%
+AI 탐지: GPT-image                         76.7%         69.8%         67.4%         81.4%
+AI 탐지: Reddit AI                         95.9%         83.1%         92.0%         95.5%
+AI 탐지: AI 편집                             97.0%         84.5%         90.9%         94.0%

@@ -1,0 +1,7 @@
+torch>=2.3
+torchvision
+numpy
+pillow
+# 학습·평가 코드만 필요
+pyarrow
+scikit-learn

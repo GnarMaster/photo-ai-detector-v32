@@ -1,0 +1,19 @@
+{
+ "thresholds": {
+  "ai": [
+   -1.124734048663672,
+   0.660672695305478,
+   0.04974123059229442
+  ],
+  "review": [
+   -3.456355716492068,
+   -1.4820086343216552,
+   0.1497987349051179
+  ]
+ },
+ "C": {
+  "A": 0.3,
+  "E": 0.03
+ },
+ "train_sets": "OpenFake core/test (all), Open Images products (all), VISION 25, SDXL edits (head E)"
+}

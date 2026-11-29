@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "head_path": ".local/dda-head-adaptation/phone-head.pt",
+  "head_sha256": "1d6444ff72fc92d594de4dce5fee0070a4ff2435987aefe16a52ee6dd36f0cd2",
+  "base_checkpoint_sha256": "b27a31d39374803ddeff02bfabb2be76e190b04300490cddfafb24f683f37e3e",
+  "manifest_sha256": "a91100d2bf12e19f7bb7b8ff3807b87901f55755ed2fea179035fd14920afd83",
+  "preprocessing": "RGB CenterCrop336 CLIP normalization"
+}
