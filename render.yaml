@@ -3,6 +3,6 @@ services:
     name: photo-ai-detector
     runtime: docker
     dockerfilePath: ./Dockerfile
-    plan: standard        # 2GB RAM: DINOv2 ViT-L + 1.2GB checkpoint do not fit in 512MB
+    plan: free            # 512MB: model may not fit; fall back to standard (2GB) or another host
     healthCheckPath: /healthz
     autoDeploy: true
