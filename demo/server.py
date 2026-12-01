@@ -8,6 +8,7 @@ from __future__ import annotations
 import io
 import json
 import math
+import os
 import sys
 import tempfile
 import threading
@@ -29,7 +30,8 @@ sys.path.insert(0, str(ROOT / "experiments"))
 from detector_v2 import DetectorV2  # noqa: E402
 from detector_v32 import DetectorV32  # noqa: E402
 
-HOST, PORT = "127.0.0.1", 7860
+HOST = os.environ.get("HOST", "127.0.0.1")  # deploy: HOST=0.0.0.0
+PORT = int(os.environ.get("PORT", "7860"))
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 CROP = 336
 MAX_BYTES = 25 * 1024 * 1024
@@ -152,6 +154,10 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path in ("/", "/index.html"):
             self.send(HTTPStatus.OK, (HERE / "index.html").read_bytes(), "text/html; charset=utf-8")
+        elif self.path == "/style.css":
+            self.send(HTTPStatus.OK, (HERE / "style.css").read_bytes(), "text/css; charset=utf-8")
+        elif self.path == "/healthz":
+            self.send(HTTPStatus.OK, b"ok", "text/plain")
         else:
             self.send(HTTPStatus.NOT_FOUND, b"not found", "text/plain")
 
